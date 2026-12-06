@@ -1,6 +1,14 @@
+const isMobile = window.matchMedia('(max-width: 768px)').matches;
+const isTablet = window.matchMedia('(max-width: 1024px)').matches;
+
+// Scale distances by screen size
+const dist = (desktop) =>
+  isMobile ? '40px' : isTablet ? '80px' : desktop;
+
 ScrollReveal().reveal(".nav" ,{
     delay: 100,
     origin: 'top' ,
+     duration: isMobile ? 1000 : 2000,
     // easing: 'cubic-bezier(0.5, 0, 0, 1)',
     interval: 600,
    distance: '100px',
@@ -8,19 +16,21 @@ ScrollReveal().reveal(".nav" ,{
    reset: false
 })
 ScrollReveal().reveal(".topphototext #toph3" ,{
-    delay: 200,
+    delay: 100,
     origin: 'left' ,
+     duration: isMobile ? 1000 : 2000,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
    duration: 1500,
-    scale: 10.8,
+    scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".topphototext h1" ,{
-    delay: 200,
-    duration: 2000 ,
+    delay: 100,
+  duration: isMobile ? 1000 : 2000,
+    
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
@@ -29,8 +39,8 @@ ScrollReveal().reveal(".topphototext h1" ,{
    reset: false
 })
 ScrollReveal().reveal(".topphototext p" ,{
-    delay: 400,
-    duration: 2000 ,
+    delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -40,8 +50,8 @@ ScrollReveal().reveal(".topphototext p" ,{
    reset: false
 })
 ScrollReveal().reveal(".topphotobutton", {
-      delay: 300,
-    duration: 2000 ,
+      delay: 100,
+    duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -54,6 +64,7 @@ ScrollReveal().reveal(".topphotobutton", {
 ScrollReveal().reveal(".nav" ,{
     delay: 100,
     origin: 'top' ,
+     duration: isMobile ? 1000 : 2000,
     // easing: 'cubic-bezier(0.5, 0, 0, 1)',
     interval: 600,
    distance: '100px',
@@ -65,15 +76,15 @@ ScrollReveal().reveal(".topphototext h3" ,{
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
-   distance: '500px',
+   duration: isMobile ? 1000 : 2000,
    opacity: 0,
    duration: 1500,
     scale: 10.85,
    reset: false
 })
 ScrollReveal().reveal(".topphototext h1" ,{
-    delay: 200,
-    duration: 2000 ,
+    delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
@@ -82,8 +93,8 @@ ScrollReveal().reveal(".topphototext h1" ,{
    reset: false
 })
 ScrollReveal().reveal(".topphototext p" ,{
-    delay: 250,
-    duration: 2000 ,
+    delay: 150,
+   duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -93,8 +104,8 @@ ScrollReveal().reveal(".topphototext p" ,{
    reset: false
 })
 ScrollReveal().reveal("#i1", {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+    duration: isMobile ? 1000 : 2000,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -105,8 +116,8 @@ ScrollReveal().reveal("#i1", {
 
 })
 ScrollReveal().reveal("#i2", {
-      delay: 300,
-    duration: 2000 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -117,8 +128,8 @@ ScrollReveal().reveal("#i2", {
 
 })
 ScrollReveal().reveal("#i3", {
-      delay: 250,
-    duration: 2000 ,
+      delay: 150,
+   duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 600,
@@ -129,8 +140,8 @@ ScrollReveal().reveal("#i3", {
 
 })
 ScrollReveal().reveal(".aleft", {
-      delay: 300,
-    duration: 2000 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
@@ -141,8 +152,8 @@ ScrollReveal().reveal(".aleft", {
 
 })
 ScrollReveal().reveal(".aright", {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -153,8 +164,8 @@ ScrollReveal().reveal(".aright", {
 
 })
 ScrollReveal().reveal(".client" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -166,8 +177,8 @@ ScrollReveal().reveal(".client" , {
 })
 
 ScrollReveal().reveal("#up" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+    duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -178,8 +189,8 @@ ScrollReveal().reveal("#up" , {
 
 })
 ScrollReveal().reveal("#down" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -190,8 +201,8 @@ ScrollReveal().reveal("#down" , {
 
 })
 ScrollReveal().reveal("#up2" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -202,8 +213,8 @@ ScrollReveal().reveal("#up2" , {
 
 })
 ScrollReveal().reveal("#down2" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -214,11 +225,11 @@ ScrollReveal().reveal("#down2" , {
 
 })
 ScrollReveal().reveal(".gridbox" , {
-      delay: 300,
-    duration: 2000 ,
+      delay: 100,
+     duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
-    interval: 400,
+    interval: 200,
    distance: '180px',
    opacity: 0,
    
@@ -227,7 +238,7 @@ ScrollReveal().reveal(".gridbox" , {
 })
 ScrollReveal().reveal(".cleft" , {
       delay: 200,
-    duration: 2000 ,
+   duration: isMobile ? 1000 : 2000,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -238,8 +249,8 @@ ScrollReveal().reveal(".cleft" , {
 
 })
 ScrollReveal().reveal(".cright ,#h31 ,#h111 ,#pp" , {
-      delay: 200,
-    duration: 2000 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
@@ -250,8 +261,8 @@ ScrollReveal().reveal(".cright ,#h31 ,#h111 ,#pp" , {
 
 })
 ScrollReveal().reveal(".vision" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+     duration: isMobile ? 1000 : 2000,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -262,8 +273,8 @@ ScrollReveal().reveal(".vision" , {
 
 })
 ScrollReveal().reveal(".mission" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -274,8 +285,8 @@ ScrollReveal().reveal(".mission" , {
 
 })
 ScrollReveal().reveal(".bar1" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+  duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -286,8 +297,8 @@ ScrollReveal().reveal(".bar1" , {
 
 })
 ScrollReveal().reveal(".bar2" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+     duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -298,8 +309,8 @@ ScrollReveal().reveal(".bar2" , {
 
 })
 ScrollReveal().reveal(".bar3" , {
-      delay: 300,
-    duration: 2500 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -310,8 +321,8 @@ ScrollReveal().reveal(".bar3" , {
 
 })
 ScrollReveal().reveal(".con" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -322,8 +333,8 @@ ScrollReveal().reveal(".con" , {
 
 })
 ScrollReveal().reveal("#f1" , {
-      delay: 200,
-    duration: 2500 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -334,8 +345,8 @@ ScrollReveal().reveal("#f1" , {
 
 })
 ScrollReveal().reveal("#f2" , {
-      delay: 300,
-    duration: 2500 ,
+      delay: 100,
+  duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -346,8 +357,8 @@ ScrollReveal().reveal("#f2" , {
 
 })
 ScrollReveal().reveal("#f3" , {
-      delay: 300,
-    duration: 2500 ,
+      delay: 100,
+ duration: isMobile ? 1000 : 2000,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -358,8 +369,8 @@ ScrollReveal().reveal("#f3" , {
 
 })
 ScrollReveal().reveal("#hp1" , {
-      delay: 300,
-    duration: 2500 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -370,19 +381,20 @@ ScrollReveal().reveal("#hp1" , {
 
 })
 ScrollReveal().reveal("#hp2" ,{
-    delay: 200,
+    delay: 100,
     origin: 'left' ,
+     duration: isMobile ? 1000 : 2000,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
    duration: 1500,
-    scale: 10.8,
+    scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal("#hpb" , {
-      delay: 300,
-    duration: 2500 ,
+      delay: 100,
+   duration: isMobile ? 1000 : 2000,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
@@ -393,134 +405,134 @@ ScrollReveal().reveal("#hpb" , {
 
 })
 ScrollReveal().reveal("#sp1" ,{
-    delay: 200,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+  duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal("#sp22" ,{
-    delay: 300,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 2000,
+ duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal("#sp2" ,{
-    delay: 200,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+  duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".box1" ,{
-    delay: 200,
+    delay: 100,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+ duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".appointment" ,{
-    delay: 200,
+    delay: 100,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
-    scale: 10.8,
+   duration: isMobile ? 1000 : 2000,
+    scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".partleft" ,{
-    delay: 200,
+    delay: 100,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+   duration: isMobile ? 1000 : 2000,
     // scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".partright" ,{
-    delay: 200,
+    delay: 100,
     origin: 'right' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+   duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".topphototext h3" ,{
-    delay: 200,
+    delay: 100,
     origin: 'left' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+  duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".ourb" ,{
-    delay: 200,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+ duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal("#bp1" ,{
-    delay: 200,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     // interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+ duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".blogbox" ,{
-    delay: 200,
+    delay: 100,
     origin: 'bottom' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 1500,
+ duration: isMobile ? 1000 : 2000,
     scale: 0.8,
    reset: false
 })
 ScrollReveal().reveal(".foot1" ,{
-    delay: 200,
+    delay: 100,
     origin: 'top' ,
     // easing: 'cubic-bezier(1, 0, 0, 1)',
     interval: 800,
    distance: '500px',
    opacity: 0,
-   duration: 500,
+ duration: isMobile ? 1000 : 2000,
     // scale: 0.8,
    reset: false
 })
