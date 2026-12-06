@@ -184,22 +184,22 @@
 
     <div class="client">
       <div class="rate" id="up">
-        <i class="fa-solid fa-award" style="color: rgb(216, 163, 66)"></i>
+        <i class="fa-solid fa-award" style="color: rgb(248, 162, 2)"></i>
         <p><sup>+</sup><span class="count">0</span> <sup>k</sup></p>
         <p id="p1">Trusted Client</p>
       </div>
       <div class="rate" id="down">
-        <i class="fa-solid fa-user-doctor" style="color: rgb(216, 163, 66)"></i>
+        <i class="fa-solid fa-user-doctor" style="color: rgb(252, 165, 4)"></i>
         <p><sup>+</sup><span class="count">0</span> <sup>k</sup></p>
         <p id="p1">Trusted Client</p>
       </div>
       <div class="rate" id="up2">
-        <i class="fa-solid fa-hand-holding-medical" style="color: rgb(216, 163, 66)"></i>
+        <i class="fa-solid fa-hand-holding-medical" style="color: rgb(252, 165, 3)"></i>
         <p><sup>+</sup><span class="count">0</span> <sup>k</sup></p>
         <p id="p1">Trusted Client</p>
       </div>
       <div class="rate" id="down2">
-        <i class="fa-regular fa-star" style="color:rgb(216, 163, 66)"></i>
+        <i class="fa-regular fa-star" style="color:rgb(207, 140, 15)"></i>
         <p><sup>+</sup> <span class="count">0</span> <sup>k</sup></p>
         <p id="p1">Trusted Client</p>
         <input type="button" value="Start" id="b1" />
@@ -748,33 +748,33 @@
 
     //for client rolling numbers 
 
-    let num = document.querySelectorAll(".count");
-    let x = [0, 0, 0, 0];
-    let a;
-    function change() {
-      for (let i = 0; i < num.length; i++) {
-        x[i] = x[i] + 9;
+  //   let num = document.querySelectorAll(".count");
+  //   let x = [0, 0, 0, 0];
+  //   let a;
+  //   function change() {
+  //     for (let i = 0; i < num.length; i++) {
+  //       x[i] = x[i] + 9;
 
-        if (x.every(value => (value >= 9999))) {
-          clearInterval(a);
-        }
-        num[i].innerText = x[i];
-      }
-    }
+  //       if (x.every(value => (value >= 9999))) {
+  //         clearInterval(a);
+  //       }
+  //       num[i].innerText = x[i];
+  //     }
+  //   }
 
 
-    $(function () {
-      $("#b1").click(function () {
-        a = setInterval(change, 1)
-      })
-    })
+  //   $(function () {
+  //     $("#b1").click(function () {
+  //       a = setInterval(change, 1)
+  //     })
+  //   })
 
-    $(function () {
-      $("#b2").click(function () {
-        clearInterval(a)
-      })
-    })
-  </script>
+  //   $(function () {
+  //     $("#b2").click(function () {
+  //       clearInterval(a)
+  //     })
+  //   })
+  // </script>
 
 </body>
 
