@@ -1,3 +1,5 @@
+  // need to change code 
+  
   let num = document.querySelectorAll(".count");
     let x = [0, 0, 0, 0];
     let a;
