@@ -50,6 +50,10 @@
     .nav{ 
         z-index: 1000;
          padding: 0 15px; 
+            display: flex;
+    justify-content: space-between;
+align-items: center;
+position: relative;
         }
 
     .nav img{
@@ -71,18 +75,27 @@
         font-size: 16px;
     }
     .list1 .list2{ 
-        top: 75px; 
-        /* left: -10%; */
+        top: 99px;
+        z-index: 10; 
+        left: -1%;
     }
     .list1 .list2 li{ 
+        z-index: 10;
         height: 60px; 
-        line-height: 60px; 
+        position: relative;
+        /* right: -80%; */
+        
+        line-height: 10px; 
         width: 85px; 
     }
 
     .list1 .list2 li a{ 
+        /* position: absolute; */
+         /* right: -80%;
+          */
+          /* top: 20px; */
         height: 60px; 
-        line-height: 60px; }
+        line-height: 10px; }
 
     .call{
          margin-left: 40px;
@@ -773,8 +786,10 @@
 
     .nav img{
         height: 55px;
+        width: 10%;
          order: 1; 
         }
+        
 
     .call{
          display: none; 
@@ -801,6 +816,7 @@
     /* line-height: 1; */
     height: 60px;
 }
+
 
 .navbar .list2 li{
   
@@ -833,9 +849,19 @@
 
   }
   .navbar .list2{
+    /* display: none; */
     position: absolute;
-    right: 100%;
-    top: 52%;
+    left: -100%;
+    top: 42%;
+    /* line-height: 60; */
+   
+
+  }
+
+  .navbar .list2 li a  {
+  line-height: 2;
+    width: 100%;
+
 
   }
   /* .navbar .list1 #logspan{
@@ -1297,6 +1323,7 @@
 
     .nav img{
          height: 45px;
+         width: 20%;
          }
 
     .nav #i1{
