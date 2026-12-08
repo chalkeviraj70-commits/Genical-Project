@@ -1,9 +1,10 @@
 
 $(document).ready(function () {
 
-    $(".out").click(function (e) {
+    $(".out").click(function (val) {
 
-        e.preventDefault();
+        val.preventDefault();
+       
 
         localStorage.removeItem("isLoggedIn");
         localStorage.removeItem("email");
